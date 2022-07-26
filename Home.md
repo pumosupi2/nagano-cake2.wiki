@@ -95,6 +95,6 @@ ___
 - Rails 6.1.6
 ___
 ## ER図
-![](https://github.com/pumosupi2/nagano-cake2/blob/develop/app/assets/images/スクリーンショット (9).png)
+![](https://github.com/pumosupi2/nagano-cake2/blob/develop/app/assets/images/er_diagram.png)
 ## 作成者
 - team_l プモスピー
